@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+twilio
+openai
+langchain
+pypdf
+faiss-cpu
+python-dotenv
